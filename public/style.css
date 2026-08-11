@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg, #667eea, #764ba2);
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    min-height:100vh;
+    display:flex;
+}
+
+
+.container{
+
+    width:100%;
+    max-width:700px;
+    padding:35px;
+    background:white;
+    border-radius:19px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+
+}
+
+
+h1{
+
+    text-align:center;
+    font-size:2.3rem;
+    color:#333;
+    margin-bottom:10px;
+
+}
+
+
+.subtitle{
+
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+
+}
+
+
+#question{
+
+    width:100%;
+    padding:12px;
+    font-size:16px;
+    border:2px solid #d6d6d6;
+    border-radius:8px;
+    outline:none;
+    margin-bottom:20px;
+
+}
+
+
+#question:focus{
+
+    border-color:#6c63ff;
+
+}
+
+
+/* Ask AI Button */
+
+#askBtn{
+
+    width:100%;
+    padding:12px;
+    font-size:16px;
+    background-color:#6c63ff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:10px;
+
+}
+
+
+#askBtn:hover{
+
+    background-color:#574bdb;
+
+}
+
+
+
+/* Clear Button Feature Start */
+
+#clearBtn{
+
+    width:100%;
+    padding:12px;
+    font-size:16px;
+    background-color:#ff4d4d;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:20px;
+
+}
+
+
+#clearBtn:hover{
+
+    background-color:#d93636;
+
+}
+
+/* Clear Button Feature End */
+
+
+
+.answer-box{
+
+    background:#f8f8ff;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+
+}
+
+
+.answer-box h2{
+
+    margin-bottom:10px;
+
+}
+
+
+#answer{
+
+    color:#555;
+    line-height:1.6;
+
+}
+
+
+
+footer{
+
+    text-align:center;
+    border-top:1px solid #ddd;
+    padding-top:15px;
+
+}
+
+
+footer p{
+
+    color:#666;
+    font-size:14px;
+
+}
