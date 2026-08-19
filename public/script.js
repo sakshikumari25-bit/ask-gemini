@@ -3,7 +3,6 @@ const askBtn = document.getElementById("askBtn");
 const answer = document.getElementById("answer");
 const clearBtn = document.getElementById("clearBtn");
 
-
 askBtn.addEventListener("click", async () => {
 
     const question = questionInput.value.trim();
@@ -17,7 +16,7 @@ askBtn.addEventListener("click", async () => {
 
     try {
 
-        const response = await fetch("/ask", {
+        const response = await fetch("http://localhost:3000/ask", {
             method: "POST",
 
             headers: {
@@ -27,10 +26,13 @@ askBtn.addEventListener("click", async () => {
             body: JSON.stringify({
                 question: question
             })
-
         });
 
         const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.answer || "Something went wrong");
+        }
 
         answer.textContent = data.answer;
 
@@ -41,12 +43,11 @@ askBtn.addEventListener("click", async () => {
         console.log(error);
 
     }
-   
+
 });
 
 
-
-// Clear Button Feature Start
+// Clear Button Feature
 
 clearBtn.addEventListener("click", function () {
 
@@ -55,5 +56,3 @@ clearBtn.addEventListener("click", function () {
     answer.textContent = "Your answer will appear here...";
 
 });
-
-// Clear Button Feature End
