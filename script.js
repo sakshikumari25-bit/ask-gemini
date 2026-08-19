@@ -15,8 +15,8 @@ askBtn.addEventListener("click", async () => {
     answer.textContent = "Thinking...";
 
     try {
-
-        const response = await fetch("http://localhost:3000/ask", {
+        // Line 20: Localhost ki jagah Render backend URL update kiya gaya hai
+        const response = await fetch("https://ask-gemini-d9ti.onrender.com/ask", {
             method: "POST",
 
             headers: {
